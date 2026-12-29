@@ -1,5 +1,4 @@
-
-Django==3.2.10
-django-multitenant==2.4.0
-psycopg2-binary==2.9.1
+Django==5.2.20
+django-multitenant==4.1.1
+psycopg2-binary==2.9.13
 django-citus==3.2.1
